@@ -43,11 +43,13 @@ Drop-in libraries and framework plugins. Several call a solving API under the ho
 - [cloudscraper-turnstile](https://github.com/CircuitSavage/cloudscraper-turnstile) — `cloudscraper` drop-in that actually solves Turnstile and the 5s challenge (via the Peak API).
 - [scrapy-turnstile](https://github.com/CircuitSavage/scrapy-turnstile) — Scrapy middleware that solves Turnstile inline so blocked spiders keep running.
 - [playwright-turnstile](https://github.com/CircuitSavage/playwright-turnstile) — Token injection for Playwright, works headless on datacenter IPs.
+- [patchright-turnstile](https://github.com/CircuitSavage/patchright-turnstile) — Turnstile in [Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) (undetected Playwright); injects the token in the page's main JS world so the widget's `data-callback` actually fires.
 - [selenium-turnstile](https://github.com/CircuitSavage/selenium-turnstile) — Injects a valid token in Selenium, no physical click.
 - [nodriver-turnstile](https://github.com/CircuitSavage/nodriver-turnstile) — Turnstile in a [nodriver](https://github.com/ultrafunkamsterdam/nodriver) browser (the modern undetected-chromedriver successor); reads the sitekey, solves via Peak, injects the token. Async, proxy-aware.
 - [camoufox-turnstile](https://github.com/CircuitSavage/camoufox-turnstile) — Turnstile in Camoufox (anti-detect Firefox); returns the token Camoufox earns on its own, solves via Peak when it stalls.
 - [scrapling-turnstile](https://github.com/CircuitSavage/scrapling-turnstile) — Turnstile in Scrapling's `StealthyFetcher`; reuses a natively earned token, solves via Peak when the fetch hits the 403/widget.
 - [drissionpage-turnstile](https://github.com/CircuitSavage/drissionpage-turnstile) — Turnstile in a [DrissionPage](https://github.com/g1879/DrissionPage) `ChromiumPage`; waits for the browser to earn its own token, solves via Peak when it stalls.
+- [browser-use-turnstile](https://github.com/CircuitSavage/browser-use-turnstile) — Adds a `solve_cloudflare_turnstile` action to a [browser-use](https://github.com/browser-use/browser-use) agent; reads the sitekey off the page, solves via Peak, injects the token.
 - [turnstile-curl](https://github.com/CircuitSavage/turnstile-curl) — Solve Turnstile from `curl_cffi` with no browser.
 - [crawl4ai-turnstile](https://github.com/CircuitSavage/crawl4ai-turnstile) — Turnstile solving for Crawl4AI crawls.
 - [pydoll-turnstile](https://github.com/CircuitSavage/pydoll-turnstile) — Turnstile in [pydoll](https://github.com/autoscrape-labs/pydoll) (drives Chrome over CDP, no webdriver); reads the sitekey, solves via Peak, injects the token. Async, proxy-aware.
