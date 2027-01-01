@@ -33,7 +33,7 @@ Hosted APIs that take a sitekey and page URL and return a valid token. Prices ar
 - **[EzCaptcha](https://www.ezcaptcha.com/)** — Solving API with a developer AppID revenue-share program.
 - **[NextCaptcha](https://nextcaptcha.com/)** — Turnstile and reCAPTCHA solving API.
 - **[Bright Data Web Unlocker](https://brightdata.com/products/web-unlocker)** — Proxy-plus-unlock product that renders and solves challenges as part of returning clean HTML.
-- **[LegacyStore Turnstile](https://legacystore.store/turnstile)** — Browser-based Cloudflare Turnstile solver API: one POST with a sitekey and page URL returns a token in typically 15–27 seconds; pay per successful solve, 100 free trial tokens, from $1.40 per 1,000 solves ($1.10 per 1,000 at 100k volume). [Docs](https://legacystore.store/turnstile).
+- **[LegacyStore Turnstile](https://legacystore.store/turnstile)** — Browser-based Cloudflare Turnstile solver API with sync and async (CapSolver-compatible `createTask`/`getTaskResult`) endpoints: one request with a sitekey and page URL returns a token in typically 15–27 seconds; pay per successful solve, 100 free trial tokens, $0.40 per 1,000 solves. [Docs](https://legacystore.store/turnstile).
 
 ## Open-source libraries and integrations
 
